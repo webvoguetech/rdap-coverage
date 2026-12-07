@@ -1,11 +1,11 @@
 {
   "source": "https://data.iana.org/rdap/dns.json",
-  "iana_publication": "2026-11-20",
-  "generated": "2026-11-30",
+  "iana_publication": "2026-12-02",
+  "generated": "2026-12-07",
   "totals": {
     "delegated": 1435,
-    "with_rdap": 1203,
-    "without_rdap": 232
+    "with_rdap": 1205,
+    "without_rdap": 230
   },
   "tlds": [
     {
@@ -1862,7 +1862,7 @@
     },
     {
       "tld": "gf",
-      "rdap": null
+      "rdap": "https://rdap.nic.gf"
     },
     {
       "tld": "gg",
@@ -3114,7 +3114,7 @@
     },
     {
       "tld": "mq",
-      "rdap": null
+      "rdap": "https://rdap.nic.mq"
     },
     {
       "tld": "mr",

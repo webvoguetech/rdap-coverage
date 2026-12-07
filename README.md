@@ -7,10 +7,10 @@ IANA's own bootstrap registry.
 | | |
 |---|---|
 | TLDs delegated | **1435** |
-| Publish RDAP | **1203** (83.8%) |
-| Publish none | **232** |
-| Distinct registry endpoints | 379 |
-| IANA bootstrap published | 2026-11-20 |
+| Publish RDAP | **1205** (84.0%) |
+| Publish none | **230** |
+| Distinct registry endpoints | 381 |
+| IANA bootstrap published | 2026-12-02 |
 
 ## Why this exists
 
@@ -25,7 +25,7 @@ this:
 Answering "does `.io` publish RDAP, and where" from that means writing a
 parser. This repo writes it once, and cross-references IANA's list of delegated
 TLDs — which the bootstrap alone cannot give you, because it only lists TLDs
-that *have* a service. That cross-reference is what produces the 232
+that *have* a service. That cross-reference is what produces the 230
 below.
 
 ## Data
@@ -41,70 +41,70 @@ its endpoint or `null`:
 A searchable version of the same data is at
 [dropperch.com/rdap-support-by-tld.html](https://dropperch.com/rdap-support-by-tld.html).
 
-## The 232 TLDs with no RDAP service
+## The 230 TLDs with no RDAP service
 
 No RDAP endpoint in IANA's bootstrap, so no client can discover a server for
 them. Nearly all are country-code TLDs: ICANN requires RDAP of gTLD registries,
 while ccTLDs set their own policy.
 
-| `.ac` | `.gf` | `.mv` | `.ws` |
-| `.ae` | `.gg` | `.mw` | `.xn--2scrj9c` |
-| `.af` | `.gh` | `.mx` | `.xn--3hcrj9c` |
-| `.ag` | `.gi` | `.my` | `.xn--45br5cyl` |
-| `.al` | `.gl` | `.mz` | `.xn--45brj9c` |
-| `.am` | `.gm` | `.nc` | `.xn--4dbrk0ce` |
-| `.ao` | `.gn` | `.ne` | `.xn--54b7fta0cc` |
-| `.aq` | `.gp` | `.ni` | `.xn--80ao21a` |
-| `.arpa` | `.gq` | `.np` | `.xn--90a3ac` |
-| `.at` | `.gr` | `.nr` | `.xn--90ae` |
-| `.aw` | `.gt` | `.nu` | `.xn--90ais` |
-| `.ax` | `.gu` | `.nz` | `.xn--d1alf` |
-| `.az` | `.gw` | `.om` | `.xn--e1a4c` |
-| `.ba` | `.hk` | `.pa` | `.xn--fiqs8s` |
-| `.bb` | `.hm` | `.pe` | `.xn--fiqz9s` |
-| `.bd` | `.hr` | `.pf` | `.xn--fpcrj9c3d` |
-| `.be` | `.hu` | `.ph` | `.xn--fzc2c9e2c` |
-| `.bf` | `.ie` | `.pk` | `.xn--gecrj9c` |
-| `.bg` | `.il` | `.ps` | `.xn--h2breg3eve` |
-| `.bi` | `.im` | `.pt` | `.xn--h2brj9c` |
-| `.bj` | `.io` | `.py` | `.xn--h2brj9c8c` |
-| `.bn` | `.iq` | `.qa` | `.xn--j1amh` |
-| `.bo` | `.ir` | `.ro` | `.xn--j6w193g` |
-| `.bs` | `.it` | `.rs` | `.xn--kprw13d` |
-| `.bt` | `.je` | `.ru` | `.xn--l1acc` |
-| `.bv` | `.jm` | `.sa` | `.xn--lgbbat1ad8j` |
-| `.bw` | `.jo` | `.sb` | `.xn--mgb9awbf` |
-| `.by` | `.jp` | `.se` | `.xn--mgba3a4f16a` |
-| `.bz` | `.kh` | `.sh` | `.xn--mgbaam7a8h` |
-| `.cd` | `.ki` | `.sj` | `.xn--mgbah1a3hjkrd` |
-| `.cf` | `.km` | `.sk` | `.xn--mgbai9azgqp6j` |
-| `.cg` | `.kn` | `.sl` | `.xn--mgbayh7gpa` |
-| `.ch` | `.kp` | `.sm` | `.xn--mgbbh1a` |
-| `.ci` | `.kw` | `.so` | `.xn--mgbbh1a71e` |
-| `.ck` | `.kz` | `.st` | `.xn--mgbc0a9azcg` |
-| `.cl` | `.la` | `.su` | `.xn--mgberp4a5d4ar` |
-| `.cn` | `.lc` | `.sv` | `.xn--mgbgu82a` |
-| `.co` | `.li` | `.sx` | `.xn--mgbpl2fh` |
-| `.cu` | `.lk` | `.sy` | `.xn--mgbtx2b` |
-| `.cw` | `.lr` | `.sz` | `.xn--mgbx4cd0ab` |
-| `.cy` | `.ls` | `.tc` | `.xn--mix891f` |
-| `.de` | `.lt` | `.td` | `.xn--node` |
-| `.dj` | `.lu` | `.tg` | `.xn--ogbpf8fl` |
-| `.dk` | `.lv` | `.tj` | `.xn--p1ai` |
-| `.dm` | `.ma` | `.tk` | `.xn--pgbs0dh` |
-| `.do` | `.mc` | `.tl` | `.xn--q7ce6a` |
-| `.dz` | `.md` | `.tm` | `.xn--qxa6a` |
-| `.edu` | `.me` | `.tn` | `.xn--qxam` |
-| `.ee` | `.mh` | `.tr` | `.xn--rvc1e0am3e` |
-| `.eg` | `.mil` | `.tt` | `.xn--s9brj9c` |
-| `.er` | `.mk` | `.ug` | `.xn--wgbh1c` |
-| `.es` | `.mm` | `.us` | `.xn--wgbl6a` |
-| `.et` | `.mn` | `.uy` | `.xn--xkc2al3hye2a` |
-| `.eu` | `.mo` | `.va` | `.xn--xkc2dl3a5ee0h` |
-| `.fk` | `.mp` | `.vc` | `.xn--y9a3aq` |
-| `.ga` | `.mq` | `.ve` | `.xn--ygbi2ammx` |
-| `.gb` | `.mr` | `.vn` | `.za` |
-| `.ge` | `.mt` | `.vu` | `.zw` |
+| `.ac` | `.gg` | `.mx` | `.xn--3hcrj9c` |
+| `.ae` | `.gh` | `.my` | `.xn--45br5cyl` |
+| `.af` | `.gi` | `.mz` | `.xn--45brj9c` |
+| `.ag` | `.gl` | `.nc` | `.xn--4dbrk0ce` |
+| `.al` | `.gm` | `.ne` | `.xn--54b7fta0cc` |
+| `.am` | `.gn` | `.ni` | `.xn--80ao21a` |
+| `.ao` | `.gp` | `.np` | `.xn--90a3ac` |
+| `.aq` | `.gq` | `.nr` | `.xn--90ae` |
+| `.arpa` | `.gr` | `.nu` | `.xn--90ais` |
+| `.at` | `.gt` | `.nz` | `.xn--d1alf` |
+| `.aw` | `.gu` | `.om` | `.xn--e1a4c` |
+| `.ax` | `.gw` | `.pa` | `.xn--fiqs8s` |
+| `.az` | `.hk` | `.pe` | `.xn--fiqz9s` |
+| `.ba` | `.hm` | `.pf` | `.xn--fpcrj9c3d` |
+| `.bb` | `.hr` | `.ph` | `.xn--fzc2c9e2c` |
+| `.bd` | `.hu` | `.pk` | `.xn--gecrj9c` |
+| `.be` | `.ie` | `.ps` | `.xn--h2breg3eve` |
+| `.bf` | `.il` | `.pt` | `.xn--h2brj9c` |
+| `.bg` | `.im` | `.py` | `.xn--h2brj9c8c` |
+| `.bi` | `.io` | `.qa` | `.xn--j1amh` |
+| `.bj` | `.iq` | `.ro` | `.xn--j6w193g` |
+| `.bn` | `.ir` | `.rs` | `.xn--kprw13d` |
+| `.bo` | `.it` | `.ru` | `.xn--l1acc` |
+| `.bs` | `.je` | `.sa` | `.xn--lgbbat1ad8j` |
+| `.bt` | `.jm` | `.sb` | `.xn--mgb9awbf` |
+| `.bv` | `.jo` | `.se` | `.xn--mgba3a4f16a` |
+| `.bw` | `.jp` | `.sh` | `.xn--mgbaam7a8h` |
+| `.by` | `.kh` | `.sj` | `.xn--mgbah1a3hjkrd` |
+| `.bz` | `.ki` | `.sk` | `.xn--mgbai9azgqp6j` |
+| `.cd` | `.km` | `.sl` | `.xn--mgbayh7gpa` |
+| `.cf` | `.kn` | `.sm` | `.xn--mgbbh1a` |
+| `.cg` | `.kp` | `.so` | `.xn--mgbbh1a71e` |
+| `.ch` | `.kw` | `.st` | `.xn--mgbc0a9azcg` |
+| `.ci` | `.kz` | `.su` | `.xn--mgberp4a5d4ar` |
+| `.ck` | `.la` | `.sv` | `.xn--mgbgu82a` |
+| `.cl` | `.lc` | `.sx` | `.xn--mgbpl2fh` |
+| `.cn` | `.li` | `.sy` | `.xn--mgbtx2b` |
+| `.co` | `.lk` | `.sz` | `.xn--mgbx4cd0ab` |
+| `.cu` | `.lr` | `.tc` | `.xn--mix891f` |
+| `.cw` | `.ls` | `.td` | `.xn--node` |
+| `.cy` | `.lt` | `.tg` | `.xn--ogbpf8fl` |
+| `.de` | `.lu` | `.tj` | `.xn--p1ai` |
+| `.dj` | `.lv` | `.tk` | `.xn--pgbs0dh` |
+| `.dk` | `.ma` | `.tl` | `.xn--q7ce6a` |
+| `.dm` | `.mc` | `.tm` | `.xn--qxa6a` |
+| `.do` | `.md` | `.tn` | `.xn--qxam` |
+| `.dz` | `.me` | `.tr` | `.xn--rvc1e0am3e` |
+| `.edu` | `.mh` | `.tt` | `.xn--s9brj9c` |
+| `.ee` | `.mil` | `.ug` | `.xn--wgbh1c` |
+| `.eg` | `.mk` | `.us` | `.xn--wgbl6a` |
+| `.er` | `.mm` | `.uy` | `.xn--xkc2al3hye2a` |
+| `.es` | `.mn` | `.va` | `.xn--xkc2dl3a5ee0h` |
+| `.et` | `.mo` | `.vc` | `.xn--y9a3aq` |
+| `.eu` | `.mp` | `.ve` | `.xn--ygbi2ammx` |
+| `.fk` | `.mr` | `.vn` | `.za` |
+| `.ga` | `.mt` | `.vu` | `.zw` |
+| `.gb` | `.mv` | `.ws` |  |
+| `.ge` | `.mw` | `.xn--2scrj9c` |  |
 
 ## Registries serving the most TLDs
 
@@ -153,5 +153,5 @@ here unmodified in substance; IANA's registries are public.
 
 Maintained alongside [DropPerch](https://dropperch.com), which monitors domain
 expiry by reading registries over RDAP. It cannot accurately monitor the
-232 TLDs listed above, which is the honest reason this list is
+230 TLDs listed above, which is the honest reason this list is
 published rather than buried.
