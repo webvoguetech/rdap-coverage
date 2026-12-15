@@ -1,7 +1,7 @@
 {
   "source": "https://data.iana.org/rdap/dns.json",
   "iana_publication": "2026-12-02",
-  "generated": "2026-12-07",
+  "generated": "2026-12-15",
   "totals": {
     "delegated": 1435,
     "with_rdap": 1205,
